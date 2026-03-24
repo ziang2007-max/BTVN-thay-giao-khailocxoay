@@ -26,6 +26,28 @@ public class Main{
         if (s==0){
             System.out.println("ban ngu vcl");
         }
+        System.out.println("Ok, toi se cho ban mot co hoi nua!");
+        System.out.println("moi nguoi choi doan so: ");
+        int k=0;
+        for (int i=0;i<5;i++) {
+            int rs = sc.nextInt();
+            if (rs == rd) {
+                System.out.println("Vcl, mai moi doan dung!");
+                k=1;
+                break;
+            } else {
+                System.out.println("Sai roi! ban con " + (5 - i -1) + " luot choi");
+                if (rs>rd){
+                    System.out.println("so cua ban lon hon dap an");
+                }
+                else{
+                    System.out.println("so cua ban nho hon dap an");
+                }
+            }
+        }
+        if (k==0){
+            System.out.println("IQ cua ban <70 ");
+        }
         sc.close();
     }
 }
